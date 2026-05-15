@@ -2,12 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Project Status
+## Commands
 
-This repository (`engiworks/uvc-desinfectant`) is newly initialized and contains no source code yet. This CLAUDE.md should be updated once the initial codebase, tooling, and project structure are established.
+```bash
+python main.py   # run the program
+```
 
-When the project is populated, document here:
-- Build, lint, and test commands
-- How to run a single test
-- High-level architecture and module boundaries
-- Key conventions specific to this codebase
+## Architecture
+
+Single-file Python project. `main.py` defines a `main()` function and runs it when executed directly.
